@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="src/output.css" rel="stylesheet">
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+<style>
+   
+     .dropdown{
+            display: none;
+        }
+        .dropdown-container:hover .dropdown{
+            display: flex;
+        }
+       .buss:hover .grd {
+          background-color: blue;  
+          color: white;
+        }
+         .buss:hover h1{
+            color: blue;
+         }
+         .usd:hover .hash {
+          background-color: blue;  
+          color: white;
+        }
+         .usd:hover h1{
+            color: blue;
+         }
+          .dropdown2{
+            display: none;
+        }
+        .dropdown-container2:hover .dropdown2{
+            display: block;
+        }
+          .culture:hover .glass {
+          background-color: blue;  
+          color: white;
+        }
+         .culture:hover p{
+            color: blue;
+         }
+         .career:hover .suit {
+          background-color: blue;  
+          color: white;
+        }
+         .career:hover p{
+            color: blue;
+         }
+         .press:hover .fold{
+          background-color: blue;  
+          color: white;
+        }
+         .press:hover p{
+            color: blue;
+         }
+          
+</style>
+
+</head>
+<body>
+    
+
+  <!-- chat icon at the bottom -->
+  <div class="bg-[rgb(3,97,240)] h-12 w-12 flex justify-center items-center  rounded-[50%] fixed z-40 text-2xl text-white top-[88vh] right-[3%]">
+    <i class="bi bi-chat-fill"></i>
+  </div>
+
+  <!-- heading -->
+    <div class="top fixed z-30 bg-[rgb(255,240,194)] h-[9vh] w-[100%] flex  gap-2 justify-center items-center  min-[500px]:w-[100%] max-[500px]:bottom-0 max-[500px]:fixed max-[500px]:h-[20vh] max-[500px]:flex-col ">
+    <div class="text-black text-l  flex justify-center ml-12 w-[60%] max-[500px]:w-fit">This website uses cookies to enhance your experience. Learn more here:</div>
+    <div class="flex gap-9 w-[30%] max-[500px]:w-fit " >
+        <span class="hover:underline-offset-4 hover:underline text-l text-[rgb(37,116,224)]"> Privacy Policy</span>
+        <span class="hover:underline-offset-4 hover:underline text-l text-[rgb(37,116,224)]">Cookie Policy</span>
+    </div>
+   </div>  
+    
+<header class="w-[100%] min-[500px]:w-[100%] bg-white z-30 fixed  h-[11vh] flex justify-between items-center max-[500px]:mt-0 max-[1024px]:mt-[9vh] min-[1024px]:mt-[9vh] ">
+
+    <div class="logo ml-[3%] flex flex-wrap items-center  max-w-screen-xl mx-auto p-4">
+        <a href="index.html" class="flex items-center space-x-3 rtl:space-x-reverse">
+            <img src="image.n/logo-mfb.png" class="h-8" alt="Monie point Logo" />
+            <button id="Business" class="self-center text-l hover:bg-[rgb(225,244,254)] py-1 px-2 rounded-2xl  whitespace-nowrap dark:text-gray-500 max-[1024px]:hidden ">Business</button>
+            <button id="personal" class="hover:bg-[rgb(225,244,254)] ml-1.5 self-center text-l py-1 px-2 rounded-2xl dark:text-gray-500  max-[1024px]:hidden ">personal</button>
+        </a>
+           </div>
+
+
+<div class="nav-buttons w-[60%] mr-[4%] h-full  flex gap-6 justify-end items-center  max-[1024px]:hidden ">
+    <div class="dropdown-container absolute mr-[43%] ">
+                 <a class="text-l text-gray-500 " href="">Products <i class="bi bi-chevron-down"></i></a>
+                  <div class="dropdown h-[55vh] w-[850px]  rounded-xl pt-5 bg-white flex justify-center gap-3 absolute  -ml-[300px] border   z-30 ">
+                 
+                  <div class="half1 w-[350px] h-fit flex flex-col gap-1">
+                    <div class="bank w-[350px]  h-fit py-1 rounded-2xl  flex flex-col gap-1 hover:bg-blue-300 " >
+                    <h1 class="text-3xl ml-2 text-blue-950">Banking</h1>
+                    <span class="text-gray-600 ml-2">Business and personal banking accounts</span>
+                </div>
+              
+                <div class="credit w-[350px]  h-fit py-1 rounded-2xl  flex flex-col gap-1 hover:bg-blue-300 " >
+                     <h1 class="text-3xl ml-2 text-blue-950">Credit</h1>
+                    <span class="text-gray-600 ml-2">Business and individual loans</span>
+                </div>
+                <div  class="pay w-[350px]  h-fit py-1 rounded-2xl  flex flex-col gap-1 hover:bg-blue-300 " >
+                     <h1 class="text-3xl ml-2 text-blue-950">Payments</h1>
+                    <span class="text-gray-600 ml-2">Accept Payments from anywhere</span>
+                </div>
+                <div class="mana w-[350px]  h-fit py-1 rounded-2xl  flex flex-col gap-1 hover:bg-blue-300 " >
+                     <h1 class="text-3xl ml-2 text-blue-950">Business Management</h1>
+                    <span class="text-gray-600 ml-2">Easy business money management & report</span>
+                </div>
+                  </div>
+                  <!-- <div class="half2  w-[390px]"> -->
+                     <div class="bank-hover  w-[390px]  h-fit  ">
+                   <div class="buss flex gap-3 w-[100%] ">
+                     <div class="grd bg-blue-300 h-8 w-8 flex justify-center items-center rounded-xl"> <i class="bi bi-grid-3x3-gap"></i></div>
+                    <span class="flex flex-col gap-1.5">
+                        <h1 class=" font-bold text-blue-950">Banking Account</h1>
+                        <p class="text-gray-600">Get a free bank account to power your business</p>
+                    </span>
+                   </div>
+                   <div class="usd flex gap-3">
+                     <div class="hash bg-blue-300 h-8 w-8 flex justify-center items-center rounded-xl">#</div>
+                    <span class="flex flex-col gap-1.5">
+                        <h1 class="font-bold text-blue-950">USSD</h1>
+                        <p class="text-gray-600">Dial *5573# for easy offline banking</p>
+                    </span>
+                   </div>
+                </div>
+              </div>
+            </div>
+                  
+                   <div class="dropdown-container2 absolute mr-[33%]">
+                <a class="text-l text-gray-500  " href="">Company <i class="bi bi-chevron-down"></i></a>
+                <div class="dropdown2  h-[30vh] w-[240px]  rounded-xl  bg-white flex flex-col items-center justify-center absolute gap-3   -ml-[5%] z-30">
+                 <div class="culture py-2 flex gap-1.5 items-center mt-5 ml-5">
+                    <span class="glass h-8 w-8 rounded-xl bg-blue-300 flex justify-center items-center"><i class="bi bi-option"></i></span>
+                    <p class="text-blue-950 font-bold">Culture</p>
+                 </div>
+                 <div class="career py-2 flex gap-1.5 items-center ml-5">
+               <span class="suit h-8 w-8 rounded-xl bg-blue-300 flex justify-center items-center"><i class="bi bi-suitcase-lg"></i></span>
+               <p class="text-blue-950 font-bold">Careers</p>
+                 </div>
+                 <div class="press py-2 flex gap-1.5 items-center ml-5">
+                      <span class="fold h-8 w-8 rounded-xl bg-blue-300 flex justify-center items-center"><i class="bi bi-folder2-open"></i></span>
+                      <p class="text-blue-950 font-bold">Press</p>
+
+                 </div>  
+                </div>
+            </div>
+            <a class="py-1.5 px-2  absolute mr-[26%] bg-[rgb(225,244,254)] text-gray-500 text-l rounded-xl" href=""> About</a>
+            <a class="py-1.5 px-2  absolute mr-[20%] hover:bg-[rgb(225,244,254)] text-gray-500 text-l rounded-xl" href="">Contact </a>
+            <a class="py-1.5 px-2  absolute mr-[16%] hover:bg-[rgb(225,244,254)] text-gray-500 text-l rounded-xl" href=""> Blog </a>
+            <div class="flex gap-3.5 absolute ml-4 mr-3.5 ">
+                <button>
+                    <a class="bg-[rgb(196,233,253)] py-1.5 px-2 rounded-xl" href="">Sign In <i class="bi bi-arrow-right-short"></i></a>
+                </button>
+                <span class="flex gap-1.5 text-gray-500">
+                   <img src="image.n/nig.svg" class="h-7 w-8" alt=""> 
+                   <i class="bi bi-chevron-down"></i>
+
+                </span>
+            </div>
+           </div>
+          
+                  
+
+                
+                 </div>
+                 </div>
+  
+        </div>
+            </div>
+          
+
+
+</div>           
+  
+<div class="list h-10 w-10 text-2xl text-[rgb(3,87,238)] border border-gray-800 rounded-3xl flex justify-center items-center max-[1024px]:mr-[5%] max-[1024px]:block min-[1024px]:hidden">
+     <i class="bi bi-list h-5 w-5 ml-1.5 "></i>
+</div>
+
+
+</header>
+
+<!-- hero section -->
+
+<div style="border-bottom-right-radius: 20% !important; border-bottom-left-radius: 20% !important;" class="hero bg-[rgb(237,248,254)] pt-[20vh] h-[80vh] flex flex-col justify-center items-center rounded-b-2xl max-[1024px]:pb-[10vh]">
+<span class="w-fit py-2 px-3.5 rounded-2xl bg-[rgb(255,240,194)]">About us</span>
+<h1 class="text-[60px] w-[50%] text-center font-bold max-[1024px]:w-[90%] max-[1024px]:text-5xl">
+    <span class="text-[rgb(3,87,238)]">
+        Powering dreams
+    </span>
+    <span class="text-[rgb(3,11,29)]">
+         across Nigeria
+    </span>
+</h1>
+</div>
+
+
+
+<!-- who we are -->
+ <main class="w-[100%] h-fit flex flex-col gap-[12vh] justify-center items-center mt-[10vh]">
+    <div class="w-[80%] h-fit flex gap-8 max-[768px]:flex-col  max-[768px]:gap-5">
+        <div class=" w-[50%] flex flex-col gap-5 max-[768px]:w-[100%]">
+        <h1 class="text-[rgb(9,34,86)] text-4xl font-medium">
+            Who we are
+        </h1>
+        <p class="text-[rgb(9,34,86)]">
+            Moniepoint MFB is a Central Bank of Nigeria (CBN)-regulated microfinance bank serving businesses and individuals across Nigeria. Our solutions power millions of small and medium-sized businesses, organisations, and retail users with access to banking and credit services.
+        </p>
+    </div>
+
+    <div class=" w-[50%] flex flex-col gap-5 text-[rgb(9,34,86)] max-[768px]:w-[100%]">
+        <p>
+            Moniepoint MFB received its license in February 2022 and helps over 10 million people and businesses with banking, access to credit and business management tools.
+        </p>
+
+        <p>
+            In August 2023, we launched our Personal banking product to further support the businesses that use our products, by banking their customers and employees. Through this product, individual users can get reliable cards, as well as bank accounts for transfers and bill payments.
+        </p>
+    </div>
+    </div>
+
+
+
+    <div class="h-[25vh] w-[80%] bg-[rgb(9,34,86)] flex justify-center items-center rounded-2xl">
+         <p class=" w-[87%] text-3xl text-[rgb(255,255,253)] text-center font-medium max-[768px]:text-[3vw] max-[500px]:text-[5vw]">
+            Moniepoint provides over <span class="text-[rgb(255,234,185)]">10 million people and businesses</span> across Nigeria with access to banking, credit and business management tools.
+         </p>
+    </div>
+ </main>
+
+ <div class="h-[90vh] w-[100%] flex  max-[768px]:flex-col">
+    <div class=" h-full w-[50%] flex flex-col justify-center items-center bg-[rgb(3,19,53)] max-[768px]:h-fit max-[768px]:my-[7vh] max-[768px]:w-[100%]">
+        <h1 class="text-4xl font-medium">
+          <span class="text-[rgb(255,240,194)]">
+                 Awesome people
+          </span>
+          <span class="text-[rgb(255,255,255)]">
+                  building for people  
+          </span>
+        </h1>
+        <p>
+            Moniepoint Microfinance Bank is run by a team of veteran bankers and technologists working to provide the most seamless and secure experience for everyone using our platform.
+        </p>
+    </div>
+    <div></div>
+ </div>
+</body>
+</html>
